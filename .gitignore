@@ -1,4 +1,5 @@
-**/*.json
-**/*.txt
-**/a.out.*
-**/a.out
+*.json
+*.txt
+a.out.*
+a.out
+.DS_Store
